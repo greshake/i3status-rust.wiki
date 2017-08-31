@@ -1,7 +1,7 @@
 Welcome to the i3status-rust Wiki! Here you can find:
 
-Documentation of available blocks
+[Documentation of available blocks](https://github.com/greshake/i3status-rust/wiki/Blocks)
 
-How to develop a new block
+[How to develop a new block](https://github.com/greshake/i3status-rust/wiki/Development)
 
-How to: Theming and Icons
+[How to: Theming and Icons](https://github.com/greshake/i3status-rust/wiki/Theming-&-Icons)
