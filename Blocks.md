@@ -170,7 +170,7 @@ interval = 10
 Key | Values | Required | Default
 ----|--------|----------|--------
 interval | Update interval in seconds | No | 10
-device | Which BAT device in /sys/class/power_supply/ to read from. | No | 0
+device | Which device in /sys/class/power_supply/ to read from. | No | BAT0
 
 ## Custom
 Creates a block that display the output of custom commands
