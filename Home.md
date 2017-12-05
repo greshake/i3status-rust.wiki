@@ -1,6 +1,6 @@
 Welcome to the i3status-rust Wiki! Here you can find:
 
-[Documentation of available blocks](https://github.com/greshake/i3status-rust/wiki/Blocks)
+[Documentation of available blocks](https://github.com/greshake/i3status-rust/blob/master/blocks.md)
 
 [How to develop a new block](https://github.com/greshake/i3status-rust/wiki/Development)
 
