@@ -7,3 +7,5 @@ Welcome to the i3status-rust Wiki! Here you can find:
 [How to: Theming and Icons](https://github.com/greshake/i3status-rust/wiki/Theming-&-Icons)
 
 [Showcase of i3status-rust in action](https://github.com/greshake/i3status-rust/wiki/Showcase)
+
+[List of past breaking changes](https://github.com/greshake/i3status-rust/wiki/past-breaking-changes)
